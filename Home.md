@@ -1,6 +1,6 @@
 # PERTINENT GATHERING INFORMATION
 
-##Aditya choudhary , roll no. - 1337
+## Aditya choudhary , roll no. - 1337
 ## Books vending machine 
 
 https://images.app.goo.gl/AtjstV4GqdT9rVNU9
